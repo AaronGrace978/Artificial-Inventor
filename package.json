@@ -21,7 +21,7 @@
     "release:win": "electron-builder --win nsis --x64 --publish always"
   },
   "dependencies": {
-    "acorn": "8.19.0",
+    "acorn": "8.19.2",
     "electron-updater": "6.8.11"
   },
   "devDependencies": {
